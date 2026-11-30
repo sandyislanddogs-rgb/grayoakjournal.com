@@ -8,6 +8,7 @@ Site: https://grayoakjournal.com
 
 ## Essays
 
+- [How to Pick a Vet, Part 1: Before You Ever Book](https://grayoakjournal.com/how-to-pick-a-vet-before-you-book/): A veterinarian's honest guide to choosing a vet before you book: word of mouth, reviews, availability, pricing, and the questions worth asking on the first call. Written for pet owners. Part 1 of two.
 - [How to Nail Your Veterinary Working Interview](https://grayoakjournal.com/veterinary-working-interview-tips/): A veterinary working interview is a two-way audition. What to ask before you say yes, what to watch once you are there, and how to leave knowing the next steps. Candidate-side companion in the hiring series.
 - [The Hires I Regret Often Skipped the Same Step](https://grayoakjournal.com/veterinary-working-interview/): Many hires I regret skipped the same step. How to set up, test, and debrief a veterinary working interview so it shows you who you're really hiring. Owner-side companion in the hiring series.
 - [How to Hire the Right Person for Your Veterinary Practice](https://grayoakjournal.com/veterinary-hiring-process/): The six-step veterinary hiring process I use for every role, from resume to working interview, and why skipping a step is what costs you. First in a six-step series.
@@ -50,6 +51,7 @@ Site: https://grayoakjournal.com
 ## Pages
 
 - [Blog — All Posts](https://grayoakjournal.com/blog/): Every essay in the journal.
+- [For Pet Owners](https://grayoakjournal.com/for-pet-owners/): Articles written for pet owners rather than veterinary professionals.
 - [Work With Us — Gray Oak Veterinary Consulting](https://grayoakjournal.com/work-with-us/): Practice consulting for independent veterinary owners — a Remote Practice Review or an On-Site Practice Intensive with two operators who built and ran their own hospitals.
 - [About Dr. V & the Journal](https://grayoakjournal.com/about/): About The Gray Oak Journal and its author, Dr. Susan Ries Valashinas, DVM.
 - [Contact](https://grayoakjournal.com/contact/): Editorial, partnership, and general inquiries.
